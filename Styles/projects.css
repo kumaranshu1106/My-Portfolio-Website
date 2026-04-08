@@ -1,0 +1,123 @@
+#project{
+    width: 100%;
+    padding: 0 10rem;
+    margin-top: var(--section-gap);
+    /* border: 5px solid red; */
+}
+
+
+#project .project-heading{
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+#project .recent-work-text{
+    font-size: var(--p-medium-font);
+    color: var(--light-color);
+}
+
+#project .project-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    column-gap:var(--xlarge-gap) ;
+    margin-top: var(--large-gap);
+}
+.project-grid .project-item img{
+    width: 100%;
+    height: 47%;
+    object-fit: contain;
+    border-bottom: 1px solid red;
+    /* border-radius: 2rem; */
+}
+
+.project-grid .project-item{
+    overflow: hidden;
+    height: 70vh;
+    box-shadow:  0 0 5px rgb(163, 163, 163);
+    border-radius: 2rem;
+    padding: var(--small-gap);
+
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.project-grid .investro-modal img,
+.project-grid .youtube-clone-modal img
+{
+    border-bottom: 1px solid black;
+    /* height: 47%; */
+}
+
+.youtube-clone-modal .project-discription{
+        margin-bottom: var(--small-gap);
+
+}
+
+
+.project-item .project-detail-container{
+    padding: var(--small-gap);
+    padding-top: var(--medium-gap);
+
+}
+.project-item .project-detail-container .project-title{
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: var(--small-gap);
+}
+
+.project-item .project-detail-container .project-sub-title{
+    font-size: 2rem;
+    color: gray;
+    font-family: "Sora";
+    margin-bottom: 1.6rem;
+}
+.project-item .project-detail-container .project-tech{
+    font-size: 1.2rem;
+    margin-bottom: var(--small-gap);
+    word-spacing: 0.4rem;
+}
+.project-item .project-detail-container .project-discription{
+    margin-top: var(--medium-gap);
+    font-size: var(--p-small-font);
+    word-spacing: 0.4rem;
+    color: rgb(41, 41, 41);
+    margin-bottom: var(--medium-gap);
+}
+
+
+.project-item .project-detail-container button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 0.7rem;
+    padding: 1rem var(--large-gap);
+    border: none;
+    background-color: rgb(218, 218, 218);
+    border-radius: 2rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.project-item .project-detail-container button img{
+        width: 2rem;
+        border: none;
+}
+    
+#project .view-all-project{
+    margin: auto;
+    margin-top: var(--medium-gap);
+    margin-bottom: var(--xlarge-gap);
+    width: fit-content;
+    padding: var(--small-gap) var(--large-gap);
+    /* border: 1px solid black; */
+    text-align: center;
+    font-size: var(--p-small-font);
+    box-shadow: 0px 0px 1px 1px rgb(171, 171, 171);
+    border-radius: 2.4rem;
+    cursor: pointer;
+}
+
+.youtube-clone-modal .project-discription{
+        margin-bottom: 0;
+}

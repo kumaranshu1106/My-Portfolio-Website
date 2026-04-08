@@ -1,0 +1,12 @@
+footer{
+    background-color: #E6B44C;
+    height: 6vh;
+    margin: 1rem var(--large-gap);
+    border-radius: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: var(--p-medium-font);
+    font-weight: 700;
+}

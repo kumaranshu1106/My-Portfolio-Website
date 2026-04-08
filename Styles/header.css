@@ -1,0 +1,97 @@
+header{
+    height: 8vh;
+    min-height: 64px;
+    font-size: 1.4rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:0 var(--xlarge-gap)  0 var(--large-gap);
+    background-color: #F7F6F3;
+    font-family: "Poppins", sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+
+    box-shadow: 0px 0px 2px  rgb(153, 153, 153);
+
+    /* border: 5px solid #3a9c29 */
+}
+
+header .my-name-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 1.25rem;
+    color: #5F5F5F;
+    letter-spacing: 0.07rem;
+    word-spacing: 0.1rem;
+}
+
+header nav a{
+    color: #5F5F5F;
+}
+
+
+header .k-icon{
+    color: #ffbb28;
+    font-weight: bold;
+    padding: 0.3rem 0.9rem;
+    /* background-color: black; */
+    box-shadow: 0 0 4px 1px rgb(212, 212, 212);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+header nav{
+    display: flex;
+    column-gap: 4.5rem;
+}
+
+header nav .nav-links:active a , 
+header nav .nav-links:hover a{
+    color: #1A1A1A;
+}
+header nav .nav-links:active .hover-underline, 
+header nav .nav-links:hover .hover-underline{
+    opacity: 100%;
+}
+
+header nav .nav-links{
+    position: relative;
+    display: flex;
+}
+
+header .nav-links .hover-underline{
+    position: absolute;
+    bottom: -0.3rem;
+    width: 100%;
+    height: 0.18rem;
+    background-color: rgb(0, 123, 255);
+    opacity: 0;
+    transition: width 0.15s;
+}
+
+header .resume-pipe{
+    width: 0.24rem;
+    height: 100%;
+    background-color: #ffbb28;
+    margin-right: var(--small-gap);
+}
+
+header .resume-nav{
+    transition: padding 0.15s, font-size 0.15s, margin 0.15s;
+}
+
+header .resume-nav:hover{
+    /* border: 1px solid #ffbb28; */
+    padding: 0 var(--small-gap);
+    font-size: 1.4rem;
+    margin-left: -1.6rem;
+}
+header .resume-nav:hover .hover-underline,
+header .resume-nav:active .hover-underline{
+    background-color: #ffbb28;
+    width: 90%;
+}
